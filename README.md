@@ -17,3 +17,13 @@ python3 auto_trim.py
 python3 renamer.py
 python3 dedupe.py
 ```
+## Screenshots
+
+### Auto Trim Videos
+![Auto Trim Videos](auto-trim-clean.png)
+
+### Video Renamer
+![Video Renamer](YOUR_RENAMER_FILENAME.png)
+
+### Video Duplicate Finder
+![Video Duplicate Finder](YOUR_DEDUPE_FILENAME.png)
