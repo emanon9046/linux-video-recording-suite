@@ -23,7 +23,8 @@ python3 dedupe.py
 ![Auto Trim Videos](auto-trim-clean.png)
 
 ### Video Renamer
-![Video Renamer](YOUR_RENAMER_FILENAME.png)
+![Video Renamer](<Screenshot from 2026-12-29 15-48-12.png>)
 
 ### Video Duplicate Finder
-![Video Duplicate Finder](YOUR_DEDUPE_FILENAME.png)
+![Video Duplicate Finder](<Screenshot from 2026-12-29 15-48-15.png>)
+
