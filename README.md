@@ -20,11 +20,11 @@ python3 dedupe.py
 ## Screenshots
 
 ### Auto Trim Videos
-![Auto Trim Videos](auto-trim-clean.png)
+![Auto Trim Videos](auto-trim.png)
 
 ### Video Renamer
-![Video Renamer](<Screenshot from 2026-12-29 15-48-12.png>)
+![Video Renamer](renamer.png)
 
 ### Video Duplicate Finder
-![Video Duplicate Finder](<Screenshot from 2026-12-29 15-48-15.png>)
+![Video Duplicate Finder](dedupe.png)
 
